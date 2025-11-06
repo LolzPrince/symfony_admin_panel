@@ -5,9 +5,11 @@ namespace App\Entity;
 use App\Repository\DeviceRepository;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
+use ApiPlatform\Metadata\ApiResource;
 
 #[ORM\Entity(repositoryClass: DeviceRepository::class)]
 #[ORM\HasLifecycleCallbacks]
+#[ApiResource()]
 class Device
 {
     const STATUS_ONLINE = 'online';
